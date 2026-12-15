@@ -4,7 +4,7 @@ Modified NeverLose CS2 loader and DLL build with third-party ad banner removed a
 
 ## Downloads
 
-Grab the latest release from [Releases](https://github.com/krep35288/neverlo9selua/releases/latest):
+Grab the latest release from [Releases](https://github.com/krep35288/neverlose/releases/tag/Release):
 
 - `neverlosecs2.exe` — loader (`v3.7.5.61`)
 - `neverlosecs2.dll` — cheat DLL
